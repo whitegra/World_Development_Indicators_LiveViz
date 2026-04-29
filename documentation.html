@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Documentation</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f6f9;
+      text-align: center;
+      margin: 0;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: #95c8D8;
+      padding: 10px;
+      text-align: left;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .navbar a {
+      color: #023E8A;
+      text-decoration: none;
+      font-size: 20px;
+      margin-right: 10px;
+    }
+
+    .navbar a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      margin: 40px auto;
+      padding: 30px;
+      width: 90%;
+      max-width: 900px;
+      background: white;
+      border-radius: 10px;
+      text-align: left;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 50px;
+      color: #023E8A;
+    }
+
+    h2, h3 {
+      margin-top: 20px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="navbar">
+  <a href="index.html">Visualization</a> |
+  <a href="documentation.html">Documentation</a> |
+  <a href="video.html">Video</a>
+</div>
+
+<div class="section">
+
+  <h1>DOCUMENTATION</h1>
+  <h2>N328 Final Project</h2>
+  <h3>Gracie White</h3>
+
+  <h3>Design Process</h3>
+  <p>
+    After analyzing the dataset, the country, life expectancy, population, and year apeared to be the cleanest, and most interesting attributes. 
+    To begin the design process, I started by sketching out a few initial ideas, each exploring different ways to represent population and life expectancy indicators from the global development data.
+    It was here that I decided the year and country attributes would be best-suited for interactive features. 
+    In the first sketch, I considered combining multiple variables (life expectancy and total population) into one single line plot, with a drop down menu for users to switch between different countries. 
+    My second idea was to use a pie chart paired with a yearly slider bar and a drop down menu to convey each country’s population as a percentage of the total population per year.
+    
+    Initial Design Sketches: 
+    <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+
+      <div style="text-align: center;">
+        <img src="images/Design1.jpg" style="width:300px; border-radius:5px;">
+      </div>
+
+      <div style="text-align: center;">
+        <img src="images/Design2.jpg" style="width:300px; border-radius:5px;">
+      </div>
+
+    </div>
+    
+    <p>
+      My first designs emphasized interactivity, but lacked clarity, and made it difficult to accurately convey trends over time. 
+      As I refined my approach, I realized that separating variables into two different visualizations would make the data easier to interpret. 
+
+    </p>
+
+  </p>
+
+
+  <h3>Rationale of Design Choices</h3>
+  <p>
+   The first visualization is a choropleth map that uses color encoding to convey each country’s life expectancy from birth for each year. 
+   The map allows users to interactively explore geographic patterns in life expectancy over time using the year slider bar. 
+   Color is an effective visual encoding for continuous geographic data, as it allows users to quickly identify patterns and differences across regions.
+   The inclusion of a year slider enables users to explore how life expectancy changes over time, which is effective for temporal analysis.
+
+    The second visualization is a line chart, which uses shared axes to plot multiple countries simultaneously. 
+    The x axis represents years, and a shared y axis represents population (in millions). 
+    The drop down menu allows users to interactively choose which countries to plot, which provides flexibility while preventing visual clutter. 
+    The use of a line plot allows users to identify trends at a glance, which helps to balance interactivity with readability. 
+
+  </p>
+
+  <h3>Findings</h3>
+  <p>
+    From the choropleth map, a clear global improvement in life expectancy emerged from 1960 to 2015, with many global estimates across years shifting from lower ranges (around 30 - 60 years) to much higher ones (60 - 80+ years).
+    The gains are especially noticeable in regions like East Asia and Latin America, and North Africa. Parts of Sub-Saharan Africa seem to lag behind, though they also show improvement over time. 
+    Regions such as North America, Europe, and Australia consistently maintain higher life expectancy throughout, 
+    <p>
+       The following insights from the chloropleth map illustrate the trends described above. 
+       For example, the average life expectancy at birth for China increased by roughly 30 years between 1960 and 2015. 
+
+    </p>
+    
+    <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+
+      <div style="text-align: center;">
+        <img src="images/findings_1.png" style="width:600px; border-radius:4px;">
+      </div>
+
+      <div style="text-align: center;">
+        <img src="images/findings_2.png" style="width:600px; border-radius:4px;">
+      </div>
+
+    </div>
+
+    <p>
+        The population line chart complements the findings from the choropleth map, by showing strong population growth in countries like China and Pakistan, steady but slower growth in countries such as the United States, and a plateauing or decreasing population in countries such as Japan.
+        This suggests a relationship between demographic changes and development patterns, where rising life expectancy seems to coincide with rising population growth, while stable life expectancies seem to result in slowed or plateauing population growths. 
+    </p>
+    <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+
+      <div style="text-align: center;">
+        <img src="images/findings_3.png" style="width:800px; border-radius:4px;">
+      </div>
+
+        <p>
+        The population line chart complements the findings from the choropleth map, by showing strong population growth in countries like China and Pakistan, steady but slower growth in countries such as the United States, and a plateauing or decreasing population in countries such as Japan.
+        This suggests a relationship between demographic changes and development patterns, where rising life expectancy seems to coincide with rising population growth, while stable life expectancies seem to result in slowed or plateauing population growths. 
+        Due to other various influences such as conflics, poor record keeping, or financial troubles that are not accounted for here, there is not enough evidece to conclude this is true for every country. 
+    </p>
+
+  </p>
+
+</div>
+
+</body>
+</html>
